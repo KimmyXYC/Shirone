@@ -42,4 +42,40 @@
     <author><name>Shirone</name></author>
     <category term="使用指南"/>
   </entry>
+  <entry>
+    <title>Welcome to the Shirone Content Repo</title>
+    <link href="https://shirone.mysqil.com/posts/guideen/" rel="alternate" type="text/html"/>
+    <id>https://shirone.mysqil.com/posts/guideen/</id>
+    <published>2026-08-27T00:00:00.000Z</published>
+    <updated>2026-08-27T00:00:00.000Z</updated>
+    <summary>A sample post showing Shirone&apos;s typography and metadata configuration.</summary>
+    <content type="html"><![CDATA[<section><h2>Welcome<a href="#welcome"><span>#</span></a></h2><p>This is a sample post using the content separation architecture. Posts live in a separate content repository, fully decoupled from the theme code.</p><section><h3>Metadata Fields<a href="#metadata-fields"><span>#</span></a></h3><p>The frontmatter supports these fields:</p><ul>
+<li><code>title</code>: Post title</li>
+<li><code>published</code>: Publication date, format <code>YYYY-MM-DD</code></li>
+<li><code>updated</code>: Last modified date, optional</li>
+<li><code>description</code>: Post summary</li>
+<li><code>image</code>: Cover image path or external URL</li>
+<li><code>category</code>: Post category</li>
+<li><code>tags</code>: Tag list</li>
+<li><code>pinned</code>: Whether to pin the post</li>
+<li><code>series</code>: Series slug, corresponds to <code>content/series/&lt;slug&gt;.md</code></li>
+<li><code>seriesOrder</code>: Order within series (integer); defaults to publication date</li>
+<li><code>draft</code>: Whether the post is a draft; drafts are excluded from production builds</li>
+<li><code>comment</code>: Whether to enable comments for this post</li>
+</ul></section><section><h3>Code Highlighting<a href="#code-highlighting"><span>#</span></a></h3><pre><code><span><span>interface</span><span> SiteIdentity</span><span> {</span></span>
+<span><span>  name</span><span>:</span><span> string</span><span>;</span></span>
+<span><span>  repo</span><span>:</span><span> string</span><span>;</span></span>
+<span><span>  mode</span><span>:</span><span> "external"</span><span> |</span><span> "local"</span><span>;</span></span>
+<span><span>}</span></span>
+<span></span>
+<span><span>const</span><span> config</span><span>:</span><span> SiteIdentity</span><span> =</span><span> {</span></span>
+<span><span>  name: </span><span>"Shirone"</span><span>,</span></span>
+<span><span>  repo: </span><span>"Shirone-Content"</span><span>,</span></span>
+<span><span>  mode: </span><span>"external"</span></span>
+<span><span>};</span></span></code></pre></section><section><h3>Blockquote Style<a href="#blockquote-style"><span>#</span></a></h3><blockquote>
+<p>This is a standard blockquote example.</p>
+</blockquote></section></section>]]></content>
+    <author><name>Shirone</name></author>
+    <category term="Getting Started"/>
+  </entry>
 </feed>

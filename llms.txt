@@ -11,6 +11,7 @@ This is the llms.txt file for Shirone. It provides a machine-readable directory 
 
 ## Articles
 - [欢迎使用 Shirone 内容仓库](https://shirone.mysqil.com/posts/guide/): 这是一篇示例文章，展示了 Shirone 博客主题的排版样式与元数据配置。
+- [Welcome to the Shirone Content Repo](https://shirone.mysqil.com/posts/guideen/): A sample post showing Shirone's typography and metadata configuration.
 
 ## Full Text Dump
 - [Full Text Archive](https://shirone.mysqil.com/llms-full.txt): Complete, concatenated Markdown content of all public articles for full-context ingestion.
