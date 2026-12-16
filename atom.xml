@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh_CN">
-  <title>Shirone</title>
-  <subtitle>A Material 3 anime blog</subtitle>
-  <link href="https://shirone.mysqil.com/" rel="alternate" type="text/html"/>
-  <link href="https://shirone.mysqil.com/atom.xml" rel="self" type="application/atom+xml"/>
-  <id>https://shirone.mysqil.com/</id>
+  <title>NepNep Blog</title>
+  <subtitle>For the love of the game.</subtitle>
+  <link href="https://blog.nepuko.cn/" rel="alternate" type="text/html"/>
+  <link href="https://blog.nepuko.cn/atom.xml" rel="self" type="application/atom+xml"/>
+  <id>https://blog.nepuko.cn/</id>
   <updated>2026-08-27T00:00:00.000Z</updated>
   <entry>
     <title>欢迎使用 Shirone 内容仓库</title>
-    <link href="https://shirone.mysqil.com/posts/guide/" rel="alternate" type="text/html"/>
-    <id>https://shirone.mysqil.com/posts/guide/</id>
+    <link href="https://blog.nepuko.cn/posts/guide/" rel="alternate" type="text/html"/>
+    <id>https://blog.nepuko.cn/posts/guide/</id>
     <published>2026-08-27T00:00:00.000Z</published>
     <updated>2026-08-27T00:00:00.000Z</updated>
     <summary>这是一篇示例文章，展示了 Shirone 博客主题的排版样式与元数据配置。</summary>
@@ -39,13 +39,13 @@
 <span><span>};</span></span></code></pre></section><section><h3>提示块样式<a href="#提示块样式"><span>#</span></a></h3><blockquote>
 <p>这是一个标准的引用与提示区块示例。</p>
 </blockquote></section></section>]]></content>
-    <author><name>Shirone</name></author>
+    <author><name>Kimmy</name></author>
     <category term="使用指南"/>
   </entry>
   <entry>
     <title>Welcome to the Shirone Content Repo</title>
-    <link href="https://shirone.mysqil.com/posts/guideen/" rel="alternate" type="text/html"/>
-    <id>https://shirone.mysqil.com/posts/guideen/</id>
+    <link href="https://blog.nepuko.cn/posts/guideen/" rel="alternate" type="text/html"/>
+    <id>https://blog.nepuko.cn/posts/guideen/</id>
     <published>2026-08-27T00:00:00.000Z</published>
     <updated>2026-08-27T00:00:00.000Z</updated>
     <summary>A sample post showing Shirone&apos;s typography and metadata configuration.</summary>
@@ -75,7 +75,7 @@
 <span><span>};</span></span></code></pre></section><section><h3>Blockquote Style<a href="#blockquote-style"><span>#</span></a></h3><blockquote>
 <p>This is a standard blockquote example.</p>
 </blockquote></section></section>]]></content>
-    <author><name>Shirone</name></author>
+    <author><name>Kimmy</name></author>
     <category term="Getting Started"/>
   </entry>
 </feed>

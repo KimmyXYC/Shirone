@@ -1,4 +1,4 @@
-# Shirone - Full Content Archive
+# NepNep Blog - Full Content Archive
 
 > Generated on 2026-12-16. Contains full text of all public articles for LLM ingestion.
 
@@ -6,7 +6,7 @@
 
 ## 欢迎使用 Shirone 内容仓库
 
-- **URL**: https://shirone.mysqil.com/posts/guide/
+- **URL**: https://blog.nepuko.cn/posts/guide/
 - **Published**: 2026-08-27
 - **Category**: 使用指南
 - **Tags**: Shirone, 博客, 指南
@@ -57,7 +57,7 @@ const config: SiteIdentity = {
 
 ## Welcome to the Shirone Content Repo
 
-- **URL**: https://shirone.mysqil.com/posts/guideen/
+- **URL**: https://blog.nepuko.cn/posts/guideen/
 - **Published**: 2026-08-27
 - **Category**: Getting Started
 - **Tags**: Shirone, blog, guide
