@@ -22,34 +22,34 @@
 <li>打开购买电子书的亚马逊官网，确认域名。</li>
 <li>下载 <a href="https://www.amazon.com/b?ie=UTF8&amp;node=16571048011">Kindle Windows 客户端</a>。</li>
 <li>安装并登录。登录时注意在下方选择与第一步匹配的亚马逊官网。</li>
-</ol><img src="https://cdn.nepuko.cn/img/2025%2F08%2F13%2F17-58-37-8bc311163ab6b446180b9e45939941df.png?imageSlim" alt="" /><ol>
+</ol><img src="https://cdn.nepuko.cn/img/2025%2F08%2F13%2F17-58-37-8bc311163ab6b446180b9e45939941df.png?imageMogr2/format/avif" alt="" /><ol>
 <li>下载书籍。</li>
-</ol><img src="https://cdn.nepuko.cn/img/2025%2F08%2F13%2F18-00-34-9ac417db6976d76ae0136d02e82c3a9d.png?imageSlim" alt="" /><ol>
+</ol><img src="https://cdn.nepuko.cn/img/2025%2F08%2F13%2F18-00-34-9ac417db6976d76ae0136d02e82c3a9d.png?imageMogr2/format/avif" alt="" /><ol>
 <li>找到电子书存储文件夹，默认位于 <code>%USERPROFILE%\Documents\My Kindle Content</code> 。</li>
 </ol></section><section><h2>提取密钥<a href="#提取密钥"><span>#</span></a></h2><ol>
 <li>下载 <a href="https://github.com/Satsuoni/DeDRM_tools">DeDRM_tools</a> 并解压。</li>
 <li>打开任务管理器，选择 Kindle，右键单击，点击创建内存转储文件。</li>
-</ol><img src="https://cdn.nepuko.cn/img/2025%2F08%2F13%2F18-00-58-972ef84e9078c70a599acb7c6f2be589.png?imageSlim" alt="" /><ol>
+</ol><img src="https://cdn.nepuko.cn/img/2025%2F08%2F13%2F18-00-58-972ef84e9078c70a599acb7c6f2be589.png?imageMogr2/format/avif" alt="" /><ol>
 <li>记录 DMP 文件路径，默认为 <code>%TEMP%\Kindle.DMP</code></li>
 <li>复制 <code>KRFKeyExtractor.exe</code> 至 Kindle 客户端根目录，默认位于 <code>C:\Program Files (x86)\Amazon\Kindle</code> 或 <code>%LOCALAPPDATA%\Amazon\Kindle\application</code> 。</li>
 <li>按 Win+R 打开运行框，输入 cmd，回车打开命令行。</li>
 <li>输入 <code>cd "C:\Program Files (x86)\Amazon\Kindle"</code> （务必根据实际情况修改路径）打开 Kindle 文件夹。</li>
 <li>输入 <code>KRFKeyExtractor.exe "%TEMP%\Kindle.DMP" "%USERPROFILE%\Documents\My Kindle Content" mykey.k4i</code> 。当看到如图提示则表示密钥计算完成。</li>
-</ol><img src="https://cdn.nepuko.cn/img/2025%2F08%2F13%2F18-01-49-d404e3c79b86eed6c9f511f33655852b.png?imageSlim" alt="" /></section><section><h2>提取书籍<a href="#提取书籍"><span>#</span></a></h2><ol>
+</ol><img src="https://cdn.nepuko.cn/img/2025%2F08%2F13%2F18-01-49-d404e3c79b86eed6c9f511f33655852b.png?imageMogr2/format/avif" alt="" /></section><section><h2>提取书籍<a href="#提取书籍"><span>#</span></a></h2><ol>
 <li>下载 <a href="https://www.mobileread.com/forums/showthread.php?t=291290">KFX Input Plugin</a>。</li>
 <li>打开 Calibre，首选项 → 插件 → 从文件加载插件。</li>
-</ol><img src="https://cdn.nepuko.cn/img/2025%2F08%2F13%2F18-02-18-5a5ad20855f9f9150544e02465cd3b88.png?imageSlim" alt="" /><ol>
+</ol><img src="https://cdn.nepuko.cn/img/2025%2F08%2F13%2F18-02-18-5a5ad20855f9f9150544e02465cd3b88.png?imageMogr2/format/avif" alt="" /><ol>
 <li>选择  <code>DeDRM_tools</code> 中的 <code>DeDRM_plugin.zip</code>。</li>
-</ol><img src="https://cdn.nepuko.cn/img/2025%2F08%2F13%2F18-02-41-0135d13bda050b23fe3ffda284793b84.png?imageSlim" alt="" /><ol>
+</ol><img src="https://cdn.nepuko.cn/img/2025%2F08%2F13%2F18-02-41-0135d13bda050b23fe3ffda284793b84.png?imageMogr2/format/avif" alt="" /><ol>
 <li>安装后先不重启，继续安装 KFX Input Plugin。安装完成后点击立即重启应用。</li>
 <li>重启应用后重新打开插件页面，在文件格式中找到 <code>DeDRM</code> ，按图示导入之前提取出的密钥文件 <code>mykey.k4i</code> 。</li>
-</ol><img src="https://cdn.nepuko.cn/img/2025%2F08%2F13%2F18-03-15-591bc2218f2a0c78bf52695f8787986c.png?imageSlim" alt="" /><ol>
+</ol><img src="https://cdn.nepuko.cn/img/2025%2F08%2F13%2F18-03-15-591bc2218f2a0c78bf52695f8787986c.png?imageMogr2/format/avif" alt="" /><ol>
 <li>将目标书籍的 AZW 文件拖入 Calibre 中。</li>
-</ol><img src="https://cdn.nepuko.cn/img/2025%2F08%2F13%2F18-03-43-4ab6da5ed3bb05e8d9724d53f7b7d662.png?imageSlim" alt="" /></section><section><h2>转换书籍<a href="#转换书籍"><span>#</span></a></h2><ol>
+</ol><img src="https://cdn.nepuko.cn/img/2025%2F08%2F13%2F18-03-43-4ab6da5ed3bb05e8d9724d53f7b7d662.png?imageMogr2/format/avif" alt="" /></section><section><h2>转换书籍<a href="#转换书籍"><span>#</span></a></h2><ol>
 <li>找到 首选项 → 工具栏与菜单 → calibre书库中书籍的右键菜单，找到 From KFX，添加到“当前操作”中。</li>
-</ol><img src="https://cdn.nepuko.cn/img/2025%2F08%2F14%2F09-11-56-2bcd6a78d6b45fafcfb54e4d3c90371f.png?imageSlim" alt="" /><ol>
+</ol><img src="https://cdn.nepuko.cn/img/2025%2F08%2F14%2F09-11-56-2bcd6a78d6b45fafcfb54e4d3c90371f.png?imageMogr2/format/avif" alt="" /><ol>
 <li>回到主页面，右键单击，在 From KFX 中找到 “Convert selected to EPUB”，执行转换。</li>
-</ol><img src="https://cdn.nepuko.cn/img/2025%2F08%2F14%2F09-14-59-41e145eec23c6a2706632726b2550c77.png?imageSlim" alt="" /><ol>
+</ol><img src="https://cdn.nepuko.cn/img/2025%2F08%2F14%2F09-14-59-41e145eec23c6a2706632726b2550c77.png?imageMogr2/format/avif" alt="" /><ol>
 <li>完成后双击打开即可看到破解后的电子书文件。</li>
 </ol></section><section><h2>注意事项<a href="#注意事项"><span>#</span></a></h2><ul>
 <li>每次下载新书都需要重新提取密钥。</li>
