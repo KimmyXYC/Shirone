@@ -9,5 +9,8 @@ This is the llms.txt file for NepNep Blog. It provides a machine-readable direct
 - [About](https://blog.nepuko.cn/about/): Author profile, technical stack, and background.
 - [Archive](https://blog.nepuko.cn/archive/): Chronological index of all published writings.
 
+## Articles
+- [无需 Kindle 的 Kindle 电子书 DRM 破解提取方案](https://blog.nepuko.cn/posts/kindle-ebook-crack/): 这是一篇示例文章，展示了 Shirone 博客主题的排版样式与元数据配置。
+
 ## Full Text Dump
 - [Full Text Archive](https://blog.nepuko.cn/llms-full.txt): Complete, concatenated Markdown content of all public articles for full-context ingestion.
