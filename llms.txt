@@ -10,6 +10,7 @@ This is the llms.txt file for NepNep Blog. It provides a machine-readable direct
 - [Archive](https://blog.nepuko.cn/archive/): Chronological index of all published writings.
 
 ## Articles
+- [Kimmy 的 2026 年度报告](https://blog.nepuko.cn/posts/2026-annual-report/): 来看看 Kimmy 的 2026 年吧。
 - [无需 Kindle 的 Kindle 电子书 DRM 破解提取方案](https://blog.nepuko.cn/posts/kindle-ebook-crack/): 使用 Kindle App 提取电子书并破解 DRM
 
 ## Full Text Dump
